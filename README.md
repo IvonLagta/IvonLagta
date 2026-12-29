@@ -1,4 +1,6 @@
-[![Hi, I'm Ivan. I'm looking for my first tech job in Ireland, in QA and software testing or junior frontend development. The full text is in the text version below.](https://github.com/IvonLagta/cmd-portfolio/raw/main/banner.svg)](https://ivonlagta.github.io/cmd-portfolio/)
+<p>
+<a href="https://ivonlagta.github.io/cmd-portfolio/" title="Play it again"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/banner-phone.svg"><img align="top" width="100%" alt="Hi, I'm Ivan. I'm looking for my first tech job in Ireland, in QA and software testing or junior frontend development. The full text is in the text version below." src="https://ivonlagta.github.io/cmd-portfolio/banner.svg"></picture></a>
+</p>
 
 <details>
 <summary>Text version</summary>
