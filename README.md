@@ -1,3 +1,8 @@
+[![Hi, I'm Ivan. I'm looking for my first tech job in Ireland, in QA and software testing or junior frontend development. The full text is in the text version below.](https://github.com/IvonLagta/cmd-portfolio/raw/main/banner.svg)](https://ivonlagta.github.io/cmd-portfolio/)
+
+<details>
+<summary>Text version</summary>
+
 # Hi, I'm Ivan 👋
 
 I'm looking for my first tech job in Ireland, in **QA and software testing** or **junior frontend development**. I studied in Dublin from 2022 to 2025, and I'll relocate from Genoa, Italy, for the job.
@@ -25,6 +30,8 @@ I like using an app in ways nobody expects and finding what breaks. In a team pr
 ![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
+
+</details>
 
 ## Featured projects
 
