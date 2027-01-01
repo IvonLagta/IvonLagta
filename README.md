@@ -11,6 +11,7 @@
 <a href="https://github.com/Onix43/project-artist-hub" title="See the code of Artist Hub"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/artist-hub-code-phone.svg"><img align="top" width="100%" alt="Artist Hub, code. HTML, CSS, JavaScript, Vite." src="https://ivonlagta.github.io/cmd-portfolio/profile/artist-hub-code.svg"></picture></a>
 <a href="https://oleksandrprotchenko.github.io/project-teamwork01/" title="Open Handmade Jewelry"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/handmade-jewelry-live-phone.svg"><img align="top" width="100%" alt="Handmade Jewelry, live page. Team project: responsive header and slide-down mobile menu." src="https://ivonlagta.github.io/cmd-portfolio/profile/handmade-jewelry-live.svg"></picture></a>
 <a href="https://github.com/OleksandrProtchenko/project-teamwork01" title="See the code of Handmade Jewelry"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/handmade-jewelry-code-phone.svg"><img align="top" width="100%" alt="Handmade Jewelry, code. HTML, CSS, JavaScript." src="https://ivonlagta.github.io/cmd-portfolio/profile/handmade-jewelry-code.svg"></picture></a>
+<a href="https://www.linkedin.com/in/ivan-lahuta" title="Open my LinkedIn"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/contact-phone.svg"><img align="top" width="100%" alt="Contact: linkedin.com/in/ivan-lahuta" src="https://ivonlagta.github.io/cmd-portfolio/profile/contact.svg"></picture></a>
 </p>
 
 <details>
@@ -53,8 +54,8 @@ I like using an app in ways nobody expects and finding what breaks. In a team pr
 | **[Artist Hub](https://github.com/Onix43/project-artist-hub)** · [Live](https://onix43.github.io/project-artist-hub/) | Team project: responsive footer and a validated review modal | HTML, CSS, JavaScript, Vite |
 | **[Handmade Jewelry](https://github.com/OleksandrProtchenko/project-teamwork01)** · [Live](https://oleksandrprotchenko.github.io/project-teamwork01/) | Team project: responsive header and slide-down mobile menu | HTML, CSS, JavaScript |
 
-</details>
-
 ## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ivan-lahuta)
+
+</details>
