@@ -1,5 +1,16 @@
+<!-- The pictures are drawn from text files by https://github.com/IvonLagta/cmd-portfolio -->
+
 <p>
 <a href="https://ivonlagta.github.io/cmd-portfolio/" title="Play it again"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/banner-phone.svg"><img align="top" width="100%" alt="Hi, I'm Ivan. I'm looking for my first tech job in Ireland, in QA and software testing or junior frontend development. The full text is in the text version below." src="https://ivonlagta.github.io/cmd-portfolio/banner.svg"></picture></a>
+<a href="https://github.com/IvonLagta?tab=repositories" title="See all my repositories"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/projects-phone.svg"><img align="top" width="100%" alt="Featured projects" src="https://ivonlagta.github.io/cmd-portfolio/profile/projects.svg"></picture></a>
+<a href="https://traveltrucks-neon.vercel.app/" title="Open TravelTrucks"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/traveltrucks-live-phone.svg"><img align="top" width="100%" alt="TravelTrucks, live page. Built alone: camper rental catalog with filters, &quot;load more&quot; pagination, detail pages and a booking form." src="https://ivonlagta.github.io/cmd-portfolio/profile/traveltrucks-live.svg"></picture></a>
+<a href="https://github.com/IvonLagta/traveltrucks" title="See the code of TravelTrucks"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/traveltrucks-code-phone.svg"><img align="top" width="100%" alt="TravelTrucks, code. Next.js 16, React 19, TypeScript, TanStack Query." src="https://ivonlagta.github.io/cmd-portfolio/profile/traveltrucks-code.svg"></picture></a>
+<a href="https://expence-tracker-team-02.vercel.app/" title="Open Expense Tracker"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/expense-tracker-live-phone.svg"><img align="top" width="100%" alt="Expense Tracker, live page. Team project: welcome, login and registration pages, and the auth layer every user flow ran through." src="https://ivonlagta.github.io/cmd-portfolio/profile/expense-tracker-live.svg"></picture></a>
+<a href="https://github.com/polina-matviienko/expence-tracker-team-02" title="See the code of Expense Tracker"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/expense-tracker-code-phone.svg"><img align="top" width="100%" alt="Expense Tracker, code. Next.js 16, TypeScript, Zustand, TanStack Query, Formik." src="https://ivonlagta.github.io/cmd-portfolio/profile/expense-tracker-code.svg"></picture></a>
+<a href="https://onix43.github.io/project-artist-hub/" title="Open Artist Hub"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/artist-hub-live-phone.svg"><img align="top" width="100%" alt="Artist Hub, live page. Team project: responsive footer and a validated review modal." src="https://ivonlagta.github.io/cmd-portfolio/profile/artist-hub-live.svg"></picture></a>
+<a href="https://github.com/Onix43/project-artist-hub" title="See the code of Artist Hub"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/artist-hub-code-phone.svg"><img align="top" width="100%" alt="Artist Hub, code. HTML, CSS, JavaScript, Vite." src="https://ivonlagta.github.io/cmd-portfolio/profile/artist-hub-code.svg"></picture></a>
+<a href="https://oleksandrprotchenko.github.io/project-teamwork01/" title="Open Handmade Jewelry"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/handmade-jewelry-live-phone.svg"><img align="top" width="100%" alt="Handmade Jewelry, live page. Team project: responsive header and slide-down mobile menu." src="https://ivonlagta.github.io/cmd-portfolio/profile/handmade-jewelry-live.svg"></picture></a>
+<a href="https://github.com/OleksandrProtchenko/project-teamwork01" title="See the code of Handmade Jewelry"><picture><source media="(max-width: 900px)" srcset="https://ivonlagta.github.io/cmd-portfolio/profile/handmade-jewelry-code-phone.svg"><img align="top" width="100%" alt="Handmade Jewelry, code. HTML, CSS, JavaScript." src="https://ivonlagta.github.io/cmd-portfolio/profile/handmade-jewelry-code.svg"></picture></a>
 </p>
 
 <details>
@@ -33,8 +44,6 @@ I like using an app in ways nobody expects and finding what breaks. In a team pr
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 
-</details>
-
 ## Featured projects
 
 | Project | What I did | Stack |
@@ -43,6 +52,8 @@ I like using an app in ways nobody expects and finding what breaks. In a team pr
 | **[Expense Tracker](https://github.com/polina-matviienko/expence-tracker-team-02)** · [Live](https://expence-tracker-team-02.vercel.app/) | Team project: welcome, login and registration pages, and the auth layer every user flow ran through | Next.js 16, TypeScript, Zustand, TanStack Query, Formik |
 | **[Artist Hub](https://github.com/Onix43/project-artist-hub)** · [Live](https://onix43.github.io/project-artist-hub/) | Team project: responsive footer and a validated review modal | HTML, CSS, JavaScript, Vite |
 | **[Handmade Jewelry](https://github.com/OleksandrProtchenko/project-teamwork01)** · [Live](https://oleksandrprotchenko.github.io/project-teamwork01/) | Team project: responsive header and slide-down mobile menu | HTML, CSS, JavaScript |
+
+</details>
 
 ## Contact
 
